@@ -35,6 +35,9 @@ const _text1 = '''
 Rent my magical place when I am on big land.
 
 1 bedroom + loft + car: [airbnb.com/h/polina](http://airbnb.com/h/polina)
+
+It is on sail, if you are thinking to make something like this your home. See [listing](https://www.realtor.com/realestateandhomes-detail/14A05-Kepuhi-Pl_Maunaloa_HI_96770_M72362-89833?cid_)
+
 ''';
 
 const _text2 = '''

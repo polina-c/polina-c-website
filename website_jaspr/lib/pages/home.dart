@@ -103,4 +103,6 @@ I play catchball with [USA Catchball Association](https://www.usacatchball.com/)
 My **second home** is in Hawaii, West Molokai. **Rent it** while I am on big land!
 
 It is **🔥 magical**! Find details [here](${AppRoutes.molokai}).
+
+And, it is on sail, if you are thinking to make something like this your home. See [listing](https://www.realtor.com/realestateandhomes-detail/14A05-Kepuhi-Pl_Maunaloa_HI_96770_M72362-89833?cid_)
 ''';
