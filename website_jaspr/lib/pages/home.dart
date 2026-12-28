@@ -57,17 +57,12 @@ My channels:
 
 ## Software Engineer
 
-I am a proud member of the [Flutter](https://flutter.dev) team in Google.
-
-[Flutter](https://flutter.dev) is a programming language designed to
-create **beautiful applications** on any platform in a simple
-and easy to understand way.
+I am a proud member of the [A2UI](https://github.com/a2ui-project/a2ui) team in Google.
 
 I am creator of
 [Flutter Chat](http://flutter-chat.com),
 [LayerLens](https://pub.dev/packages/layerlens)
 and [Leak Tracker](https://github.com/dart-lang/leak_tracker/blob/main/doc/leak_tracking/OVERVIEW.md).
-And, at the moment I am in the team that is putting together [GenUI SDK](https://github.com/flutter/genui).
 
 ## Judge at Yearly Oral Math Olympiad
 
