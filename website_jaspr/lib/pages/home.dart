@@ -36,7 +36,7 @@ Kirkland, WA, US.
 
 const _text2 =
     '''
-## Researcher and practitioner of spirituality and psychology
+## Researcher and practitioner of psychology and spirituality
 
 I am helping people with their life challenges and to become more and more powerful in their everyday 
 things.
