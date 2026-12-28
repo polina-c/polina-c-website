@@ -36,14 +36,14 @@ Kirkland, WA, US.
 
 const _text2 =
     '''
-## Researcher and practitioner of 
+## Researcher and practitioner of spirituality and psychology
 
-I help people with their life challenges and with finding their next power and direction,
-using tools and methods from veriaty of traditions and psicological studies.
+I am helping people with their life challenges and to become more and more powerful in their everyday 
+things.
 
 Message me [on telegram](https://t.me/polina_c) to book a session.
 
-I am also author of [The Field](https://www.amazon.com/dp/B0G4FS4JL4) /
+I am author of [The Field](https://www.amazon.com/dp/B0G4FS4JL4) /
 [Поле](https://docs.google.com/document/d/1wfT5f0Y98_wDo-FqqqTAowRbxZsnPZUWYJ_w61JqNBo/edit?usp=sharing)
 
 ![The Field](https://live.staticflickr.com/65535/54974095107_2004b853d7_t.jpg)
